@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Studio Signal is a four-beat rhythm challenge from the Gary Hayward artist site.">
+    <meta name="theme-color" content="#181618">
+    <title>Studio Signal | Gary Hayward</title>
+    <link rel="stylesheet" href="./studio-signal.css">
+    <script src="./studio-signal.js" defer></script>
+    <script src="./assets/scroll-scenes.js" defer></script>
+    <script src="./assets/scroll-glide.js" defer></script>
+  </head>
+  <body>
+    <header class="studio-header">
+      <a class="studio-brand" href="./index.html#studio" aria-label="Gary Hayward, back to the studio">
+        <span class="studio-brand__mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Gary Hayward <small>Volt Edge</small></span>
+      </a>
+      <a class="studio-back" href="./index.html#studio">Back to the studio</a>
+    </header>
+    <main class="studio-main">
+      <section class="studio-intro" aria-labelledby="studio-title" data-scroll-pass data-scroll-leave>
+        <div class="studio-intro__content">
+          <h1 id="studio-title">Studio <em>Signal.</em></h1>
+          <p>Follow the four-beat count-in, then keep the rhythm. Tap the pad or press <kbd>Space</kbd> as each beat lands.</p>
+          <a class="studio-intro__play" href="#play">Go to the game</a>
+        </div>
+        <dl class="studio-meta">
+          <div><dt>Tempo</dt><dd>96 <span>BPM</span></dd></div>
+          <div><dt>Length</dt><dd>4 <span>Beats</span></dd></div>
+        </dl>
+      </section>
+
+      <section class="game" id="play" tabindex="-1" aria-labelledby="game-title" data-phase="ready" data-scroll-enter>
+        <div class="game__top">
+          <div>
+            <h2 id="game-title">Ready for a take?</h2>
+            <p id="game-status" class="game__status" aria-live="polite" aria-atomic="true">Start whenever you’re ready. Sound is optional.</p>
+          </div>
+          <button class="game__sound" id="sound-toggle" type="button" aria-pressed="true" hidden>
+            <span class="game__sound-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Sound <span id="sound-state" aria-hidden="true">on</span></span>
+          </button>
+        </div>
+
+        <ol class="beat-grid" aria-label="Four beats">
+          <li class="beat"><span class="beat__number"><span class="visually-hidden">Beat </span>1</span><span class="beat__result">Ready</span></li>
+          <li class="beat"><span class="beat__number"><span class="visually-hidden">Beat </span>2</span><span class="beat__result">Ready</span></li>
+          <li class="beat"><span class="beat__number"><span class="visually-hidden">Beat </span>3</span><span class="beat__result">Ready</span></li>
+          <li class="beat"><span class="beat__number"><span class="visually-hidden">Beat </span>4</span><span class="beat__result">Ready</span></li>
+        </ol>
+
+        <div class="game__bottom">
+          <button class="start-take" id="start-take" type="button" hidden>Start take</button>
+          <button class="tap-pad" id="tap-pad" type="button" hidden>
+            <span>Tap beat</span><kbd aria-hidden="true">Space</kbd>
+          </button>
+          <dl class="game__score">
+            <dt>Take score</dt>
+            <dd><span id="score-value">0</span><span class="game__total"> / 400</span></dd>
+          </dl>
+        </div>
+        <noscript><p class="game__status">Studio Signal needs JavaScript to play.</p></noscript>
+      </section>
+    </main>
+    <footer class="studio-footer" data-scroll-enter><span>Gary Hayward</span><span>Studio Signal</span></footer>
+  </body>
+</html>
