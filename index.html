@@ -5,81 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#181618">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="description" content="Gary Hayward is an Australian singer and songwriter. Listen to his collaborations and explore the Volt Edge recordings, portraits and archive.">
-  <meta property="og:title" content="Gary Hayward | Volt Edge">
-  <meta property="og:description" content="Original vocals, collaborations and the Volt Edge archive. From Yackandandah, Australia.">
+  <meta name="description" content="Watch Breathless and more music videos from Australian singer and songwriter Gary Hayward. Listen to his collaborations and explore the Volt Edge archive.">
+  <meta property="og:title" content="Gary Hayward | Music &amp; Videos">
+  <meta property="og:description" content="Breathless, music videos and original vocals from Gary Hayward in Yackandandah, Australia.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://globalgupta1-bot.github.io/gary-hayward-volt-edge/assets/gary-red-studio.webp">
-  <meta property="og:image:alt" content="Gary Hayward beside a microphone in a red-lit studio">
+  <meta property="og:image" content="https://globalgupta1-bot.github.io/gary-hayward-volt-edge/assets/gary-roses.webp">
+  <meta property="og:image:alt" content="Gary Hayward seated amid red roses and falling petals">
   <link rel="icon" href="./assets/favicon.png" type="image/png">
   <link rel="preload" href="./assets/humane-bold.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="./assets/gary-red-studio.webp" as="image">
   <link rel="stylesheet" href="./assets/site.css">
   <link rel="stylesheet" href="./assets/scene-interactions.css">
   <link rel="stylesheet" href="./assets/gallery-gestures.css">
   <link rel="stylesheet" href="./assets/bio-scroll.css">
+  <link rel="stylesheet" href="./assets/artist-edition.css">
   <script defer src="./assets/site.js"></script>
   <script defer src="./assets/scroll-scenes.js"></script>
   <script defer src="./assets/scene-interactions.js"></script>
   <script defer src="./assets/scroll-glide.js"></script>
-  <title>Gary Hayward | Volt Edge</title>
+  <script defer src="./assets/music-videos.js"></script>
+  <title>Gary Hayward | Music &amp; Videos</title>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="masthead" id="top">
     <a class="brand" href="#top" aria-label="Gary Hayward home"><span class="monogram" aria-hidden="true">GH</span></a>
-    <nav class="desktop-nav" aria-label="Main navigation"><a href="#tracks">Music</a><a href="#releases">Releases</a><a href="#about">About</a></nav>
-    <a class="masthead__menu" href="#footer" data-menu-toggle><span>Volt Edge</span><span class="menu-glyph" aria-hidden="true"></span><span class="sr-only"> menu</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation"><a href="#music-videos">Videos</a><a href="#tracks">Music</a><a href="#releases">Releases</a><a href="#about">About</a></nav>
+    <a class="masthead__menu" href="#footer" data-menu-toggle><span>Menu</span><span class="menu-glyph" aria-hidden="true"></span></a>
   </header>
   <main id="main">
     <section class="hero grain" data-scroll-leave aria-labelledby="hero-title">
-      <img class="hero__image" src="./assets/gary-red-studio.webp" width="1280" height="958" alt="" fetchpriority="high">
+      <picture class="hero__art">
+        <source media="(max-width: 42rem)" srcset="./assets/gary-roses-mobile.webp">
+        <img class="hero__image" src="./assets/gary-roses.webp" width="2000" height="1497" alt="Gary Hayward seated amid red roses and falling petals" fetchpriority="high">
+      </picture>
       <div class="hero__veil" aria-hidden="true"></div>
       <div class="hero__body shell">
         <div class="hero__copy">
           <p class="eyebrow hero__role">Singer &amp; songwriter</p>
           <h1 id="hero-title" class="hero__title"><span>Gary</span> <span>Hayward</span></h1>
-          <a class="stamp stamp--orange" href="#tracks">Listen now</a>
+          <div class="hero__actions">
+            <a class="stamp stamp--orange" href="#featured">Featured: Breathless</a>
+            <a class="hero__text-link" href="#music-videos">Music videos</a>
+          </div>
         </div>
       </div>
-      <div class="hero__foot shell"><span>Yackandandah, Victoria</span><a class="down-link" href="#vinyl">Explore <i aria-hidden="true"></i></a></div>
+      <div class="hero__foot shell"><span>Yackandandah, Victoria</span><a class="down-link" href="#featured">Explore <i aria-hidden="true"></i></a></div>
+    </section>
+
+    <section class="spotlight-section grain" id="featured" aria-labelledby="featured-title">
+      <div class="spotlight-shell shell" data-scroll-enter data-scroll-pass>
+        <div class="spotlight-copy">
+          <p class="eyebrow">Featured song</p>
+          <h2 class="spotlight-title display-title" id="featured-title"><span class="scroll-type">Breathless</span></h2>
+          <p>Vocals by Gary Hayward. Music by Jigs Trippin.</p>
+          <div class="spotlight-actions">
+            <a class="stamp stamp--paper" href="https://www.youtube.com/watch?v=dPLY2OHepz8" data-video-title="Breathless" target="_blank" rel="noopener noreferrer">Watch Breathless</a>
+            <a class="stamp stamp--outline" href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" target="_blank" rel="noopener noreferrer">Listen to the remix</a>
+          </div>
+        </div>
+        <div class="spotlight-art">
+          <img src="./assets/gary-performance.webp" width="1280" height="958" alt="Black-and-white double exposure of Gary singing on stage" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="screening-section grain" id="music-videos" aria-labelledby="videos-title">
+      <div class="shell">
+        <header class="screening-head"><h2 class="display-title" id="videos-title" data-scroll-enter><span class="scroll-type">Music videos</span></h2></header>
+        <div class="video-grid">
+          <article class="video-card" data-scroll-enter data-scroll-pass>
+            <a class="video-card__art" href="https://www.youtube.com/watch?v=dPLY2OHepz8" data-video-title="Breathless" target="_blank" rel="noopener noreferrer" aria-label="Watch Breathless">
+              <img src="./assets/gary-stage-amber.webp" width="1440" height="1078" alt="" loading="lazy" decoding="async">
+              <span class="video-card__play" aria-hidden="true"></span>
+            </a>
+            <div class="video-card__copy"><h3 class="video-card__title">Breathless</h3><p>With Jigs Trippin</p></div>
+          </article>
+          <article class="video-card" data-scroll-enter data-scroll-pass>
+            <a class="video-card__art" href="https://www.youtube.com/watch?v=e7LiFRUADeQ" data-video-title="FREE" target="_blank" rel="noopener noreferrer" aria-label="Watch FREE">
+              <img src="./assets/gary-guitar-lamps.webp" width="1440" height="1078" alt="" loading="lazy" decoding="async">
+              <span class="video-card__play" aria-hidden="true"></span>
+            </a>
+            <div class="video-card__copy"><h3 class="video-card__title">FREE</h3><p>With Jigs Trippin</p></div>
+          </article>
+          <article class="video-card" data-scroll-enter data-scroll-pass>
+            <a class="video-card__art" href="https://www.youtube.com/watch?v=JvG5gP-Fouc" data-video-title="Nowhere Man Two" target="_blank" rel="noopener noreferrer" aria-label="Watch Nowhere Man Two">
+              <img src="./assets/gary-blue-studio.webp" width="1440" height="1078" alt="" loading="lazy" decoding="async">
+              <span class="video-card__play" aria-hidden="true"></span>
+            </a>
+            <div class="video-card__copy"><h3 class="video-card__title">Nowhere Man Two</h3><p>With David Wurden</p></div>
+          </article>
+        </div>
+      </div>
     </section>
 
     <div class="orange-field grain">
-      <section class="vinyl" id="vinyl" aria-labelledby="vinyl-title">
-        <h2 class="sr-only" id="vinyl-title">The record</h2>
-        <div class="vinyl__pin">
-          <div class="vinyl__mark shell"><span>Gary Hayward</span><span>Volt Edge</span></div>
-          <a class="vinyl__record" href="#tracks" aria-label="Explore Gary Hayward’s tracks">
-            <span class="vinyl__disc" aria-hidden="true">
-              <span class="vinyl__label">
-                <img src="./assets/gary-spotlight.webp" width="1280" height="958" alt="">
-                <span class="vinyl__label-top">Original vocals &amp; lyrics</span><span class="vinyl__type">Volt<br>Edge</span>
-                <span class="vinyl__spindle"></span><span class="vinyl__label-bottom">Gary Hayward</span>
-              </span>
-            </span>
-          </a>
-          <div class="vinyl__sleeve" aria-hidden="true">
-            <img src="./assets/gary-spotlight.webp" width="1280" height="958" alt="">
-            <span>Volt Edge</span>
-          </div>
-          <p class="vinyl__cue"><a href="#track-stairway">Featured track <span aria-hidden="true">·</span> Stairway to the Stars</a></p>
-        </div>
-      </section>
-
       <section class="tracks section-space shell" id="tracks" data-scroll-pass aria-labelledby="tracks-title">
         <h2 class="display-title tracks__title" id="tracks-title" data-scroll-enter><span class="scroll-type">Track list</span></h2>
         <p class="tracks__intro">Lyrics and vocals by Gary Hayward. Music by Jigs Tripping.</p>
         <div class="tracks__body">
           <ol class="track-list" role="list">
-            <li data-scroll-enter><a class="track" id="track-stairway" href="https://soundcloud.com/gary-hayward-volt-edge/stairway-to-the-stars-gary" aria-describedby="track-info-1" data-play="Stairway to the Stars" target="_blank" rel="noopener noreferrer" aria-label="Play Stairway to the Stars on SoundCloud"><span class="track__number" aria-hidden="true">01</span><span class="track__title">Stairway to the Stars</span><span class="track__meta" id="track-info-1"><span>2026</span><span>6:04</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/drink-me-gary-hayward-lyrics" aria-describedby="track-info-2" data-play="Drink With Me" target="_blank" rel="noopener noreferrer" aria-label="Play Drink With Me on SoundCloud"><span class="track__number" aria-hidden="true">02</span><span class="track__title">Drink With Me</span><span class="track__meta" id="track-info-2"><span>2026</span><span>5:20</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/free-dance-with-me-gary" aria-describedby="track-info-3" data-play="Free Dance With Me" target="_blank" rel="noopener noreferrer" aria-label="Play Free Dance With Me on SoundCloud"><span class="track__number" aria-hidden="true">03</span><span class="track__title">Free Dance With Me</span><span class="track__meta" id="track-info-3"><span>2026</span><span>3:55</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/love-will-tear-us-apart" aria-describedby="track-info-4" data-play="Love Will Tear Us Apart" target="_blank" rel="noopener noreferrer" aria-label="Play Love Will Tear Us Apart on SoundCloud"><span class="track__number" aria-hidden="true">04</span><span class="track__title">Love Will Tear Us Apart</span><span class="track__meta" id="track-info-4"><span>2025</span><span>5:52</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/hallucinations-1-jigs-tripping-music-gary-hayward-lyrics-and-vocals" aria-describedby="track-info-5" data-play="Hallucinations" target="_blank" rel="noopener noreferrer" aria-label="Play Hallucinations on SoundCloud"><span class="track__number" aria-hidden="true">05</span><span class="track__title">Hallucinations</span><span class="track__meta" id="track-info-5"><span>2025</span><span>5:00</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/iris-eyes-collaboration-gary-hayward-lyrics-and-vocalsjigs-tripping-music" aria-describedby="track-info-6" data-play="Iris Eyes" target="_blank" rel="noopener noreferrer" aria-label="Play Iris Eyes on SoundCloud"><span class="track__number" aria-hidden="true">06</span><span class="track__title">Iris Eyes</span><span class="track__meta" id="track-info-6"><span>2025</span><span>4:52</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/rain-collaboration-gary-hayward-lyrics-vocals-and-lyricsjigs-tripping-music-and-brilliance" aria-describedby="track-info-7" data-play="Rain" target="_blank" rel="noopener noreferrer" aria-label="Play Rain on SoundCloud"><span class="track__number" aria-hidden="true">07</span><span class="track__title">Rain</span><span class="track__meta" id="track-info-7"><span>2025</span><span>4:30</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
-            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" aria-describedby="track-info-8" data-play="Breathless #2 (Remix)" target="_blank" rel="noopener noreferrer" aria-label="Play Breathless #2 (Remix) on SoundCloud"><span class="track__number" aria-hidden="true">08</span><span class="track__title">Breathless #2 (Remix)</span><span class="track__meta" id="track-info-8"><span>2024</span><span>5:13</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" id="track-breathless" href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" aria-describedby="track-info-8" data-play="Breathless #2 (Remix)" target="_blank" rel="noopener noreferrer" aria-label="Play Breathless #2 (Remix) on SoundCloud"><span class="track__number" aria-hidden="true">01</span><span class="track__title">Breathless #2 (Remix)</span><span class="track__meta" id="track-info-8"><span>2024</span><span>5:13</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" id="track-stairway" href="https://soundcloud.com/gary-hayward-volt-edge/stairway-to-the-stars-gary" aria-describedby="track-info-1" data-play="Stairway to the Stars" target="_blank" rel="noopener noreferrer" aria-label="Play Stairway to the Stars on SoundCloud"><span class="track__number" aria-hidden="true">02</span><span class="track__title">Stairway to the Stars</span><span class="track__meta" id="track-info-1"><span>2026</span><span>6:04</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/drink-me-gary-hayward-lyrics" aria-describedby="track-info-2" data-play="Drink With Me" target="_blank" rel="noopener noreferrer" aria-label="Play Drink With Me on SoundCloud"><span class="track__number" aria-hidden="true">03</span><span class="track__title">Drink With Me</span><span class="track__meta" id="track-info-2"><span>2026</span><span>5:20</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/free-dance-with-me-gary" aria-describedby="track-info-3" data-play="Free Dance With Me" target="_blank" rel="noopener noreferrer" aria-label="Play Free Dance With Me on SoundCloud"><span class="track__number" aria-hidden="true">04</span><span class="track__title">Free Dance With Me</span><span class="track__meta" id="track-info-3"><span>2026</span><span>3:55</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/love-will-tear-us-apart" aria-describedby="track-info-4" data-play="Love Will Tear Us Apart" target="_blank" rel="noopener noreferrer" aria-label="Play Love Will Tear Us Apart on SoundCloud"><span class="track__number" aria-hidden="true">05</span><span class="track__title">Love Will Tear Us Apart</span><span class="track__meta" id="track-info-4"><span>2025</span><span>5:52</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/hallucinations-1-jigs-tripping-music-gary-hayward-lyrics-and-vocals" aria-describedby="track-info-5" data-play="Hallucinations" target="_blank" rel="noopener noreferrer" aria-label="Play Hallucinations on SoundCloud"><span class="track__number" aria-hidden="true">06</span><span class="track__title">Hallucinations</span><span class="track__meta" id="track-info-5"><span>2025</span><span>5:00</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/iris-eyes-collaboration-gary-hayward-lyrics-and-vocalsjigs-tripping-music" aria-describedby="track-info-6" data-play="Iris Eyes" target="_blank" rel="noopener noreferrer" aria-label="Play Iris Eyes on SoundCloud"><span class="track__number" aria-hidden="true">07</span><span class="track__title">Iris Eyes</span><span class="track__meta" id="track-info-6"><span>2025</span><span>4:52</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
+            <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/rain-collaboration-gary-hayward-lyrics-vocals-and-lyricsjigs-tripping-music-and-brilliance" aria-describedby="track-info-7" data-play="Rain" target="_blank" rel="noopener noreferrer" aria-label="Play Rain on SoundCloud"><span class="track__number" aria-hidden="true">08</span><span class="track__title">Rain</span><span class="track__meta" id="track-info-7"><span>2025</span><span>4:30</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
             <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/regrets-1-gary-haywrd-lyrics-and-vocals-jigs-tripping-music" aria-describedby="track-info-9" data-play="Regrets" target="_blank" rel="noopener noreferrer" aria-label="Play Regrets on SoundCloud"><span class="track__number" aria-hidden="true">09</span><span class="track__title">Regrets</span><span class="track__meta" id="track-info-9"><span>2024</span><span>4:36</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
             <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/daydreaming-3-collab-gary-hayward-lyrics-and-vocals-jigs-tripping-music" aria-describedby="track-info-10" data-play="Daydreaming" target="_blank" rel="noopener noreferrer" aria-label="Play Daydreaming on SoundCloud"><span class="track__number" aria-hidden="true">10</span><span class="track__title">Daydreaming</span><span class="track__meta" id="track-info-10"><span>2024</span><span>5:14</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
             <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/seeds-of-life-gary-hayward-lyrics-and-vocals-jigs-tripping-music" aria-describedby="track-info-11" data-play="Seeds of Life" target="_blank" rel="noopener noreferrer" aria-label="Play Seeds of Life on SoundCloud"><span class="track__number" aria-hidden="true">11</span><span class="track__title">Seeds of Life</span><span class="track__meta" id="track-info-11"><span>2024</span><span>5:22</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
@@ -88,7 +120,7 @@
             <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/the-traveller-3rock-opera-colabs-music-jigs-trippingvocals-and-words-gary-hayward" aria-describedby="track-info-14" data-play="The Traveller" target="_blank" rel="noopener noreferrer" aria-label="Play The Traveller on SoundCloud"><span class="track__number" aria-hidden="true">14</span><span class="track__title">The Traveller</span><span class="track__meta" id="track-info-14"><span>2023</span><span>6:13</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
             <li data-scroll-enter><a class="track" href="https://soundcloud.com/gary-hayward-volt-edge/floating-on-air-1-1-colab-music-jiggs-tripping-words-and-all-vocals-gary-hayward" aria-describedby="track-info-15" data-play="Floating on Air" target="_blank" rel="noopener noreferrer" aria-label="Play Floating on Air on SoundCloud"><span class="track__number" aria-hidden="true">15</span><span class="track__title">Floating on Air</span><span class="track__meta" id="track-info-15"><span>2023</span><span>4:44</span></span><span class="track__rail" aria-hidden="true"><i class="record-play"></i><i class="wave"></i></span></a></li>
           </ol>
-          <figure class="track-portrait" data-scroll-enter><img src="./assets/gary-performance.webp" width="1280" height="958" alt="Black-and-white portrait of Gary singing into a handheld microphone"></figure>
+          <figure class="track-portrait" data-scroll-enter><img src="./assets/gary-stage-amber.webp" width="1440" height="1078" alt="Gary singing into a microphone under amber stage lights" loading="lazy" decoding="async"></figure>
         </div>
         <a class="stamp stamp--dark tracks__all" href="#listen">Browse the catalogue</a>
       </section>
@@ -102,15 +134,11 @@
               <h3>Buddha Shop Australia</h3><p>Gary’s shop in Yackandandah.</p><a class="stamp stamp--dark" href="https://www.buddhashop.com.au/" target="_blank" rel="noopener noreferrer">Visit the shop</a>
             </li>
             <li class="extra-card">
-              <div class="extra-card__visual extra-card__visual--archive" aria-hidden="true"><img src="./assets/gary-spotlight.webp" width="1280" height="958" alt=""><span class="extra-card__art">Volt<br>Edge</span></div>
-              <h3>The Volt Edge archive</h3><p>Studio recordings from 1983.</p><a class="stamp stamp--dark" href="https://volt-edge.bandcamp.com/album/where-are-you" target="_blank" rel="noopener noreferrer">Get the album</a>
-            </li>
-            <li class="extra-card">
               <div class="extra-card__visual extra-card__visual--wallpaper" aria-hidden="true"><img src="./assets/gary-performance.webp" width="1280" height="958" alt=""></div>
               <h3>Gary Hayward wallpaper</h3><p>Performance portrait · 1280 × 958</p><a class="stamp stamp--dark" href="./assets/gary-performance.webp" download="Gary-Hayward-Wallpaper.webp">Download wallpaper</a>
             </li>
             <li class="extra-card">
-              <div class="extra-card__visual extra-card__visual--press" aria-hidden="true"><img src="./assets/gary-red-studio.webp" width="1280" height="958" alt=""><span class="extra-card__art">Press<br>Kit</span></div>
+              <div class="extra-card__visual extra-card__visual--press" aria-hidden="true"><img src="./assets/gary-blue-studio.webp" width="1440" height="1078" alt="" loading="lazy" decoding="async"><span class="extra-card__art">Press<br>Kit</span></div>
               <h3>Press kit</h3><p>Artist bio, music links and portraits.</p><a class="stamp stamp--dark" href="./assets/gary-hayward-press-kit.zip" download>Download press kit</a>
             </li>
           </ul>
@@ -128,9 +156,9 @@
       </section>
     </div>
 
-    <div class="tape tape--dark" data-scroll-pass aria-hidden="true"><span>Gary Hayward <b>✦</b> Volt Edge <b>✦</b> Gary Hayward <b>✦</b> Volt Edge <b>✦</b> </span><span>Gary Hayward <b>✦</b> Volt Edge <b>✦</b> Gary Hayward <b>✦</b> Volt Edge <b>✦</b> </span></div>
+    <div class="tape tape--dark" data-scroll-pass aria-hidden="true"><span>Gary Hayward <b>✦</b> Music &amp; videos <b>✦</b> Gary Hayward <b>✦</b> Music &amp; videos <b>✦</b> </span><span>Gary Hayward <b>✦</b> Music &amp; videos <b>✦</b> Gary Hayward <b>✦</b> Music &amp; videos <b>✦</b> </span></div>
 
-    <div class="dark-field dotted grain" data-scroll-pass>
+    <div class="dark-field night-field dotted grain" data-scroll-pass>
       <section class="live section-space shell" id="live" data-scroll-enter data-scroll-pass aria-labelledby="live-title">
         <h2 class="display-title" id="live-title" data-scroll-enter><span class="scroll-type">Live dates</span></h2>
         <p>New dates to be announced</p>
@@ -142,10 +170,10 @@
         <div class="release-deck" data-deck>
           <div class="release-stage" data-deck-surface data-scroll-enter data-scroll-pass>
             <div class="release-fan" data-fan aria-label="Selected release covers">
-              <div class="release-cover release-cover--stairway" data-cover style="--offset: 0"><a href="https://soundcloud.com/gary-hayward-volt-edge/stairway-to-the-stars-gary" target="_blank" rel="noopener noreferrer" data-release-name="Stairway to the Stars" data-release-meta="2026 · With Jigs Tripping" data-release-platform="SoundCloud"><img src="./assets/gary-red-studio.webp" width="1280" height="958" alt=""><span>Stairway<br>to the Stars</span></a></div>
+              <div class="release-cover release-cover--breathless" data-cover style="--offset: 0"><a href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" target="_blank" rel="noopener noreferrer" data-release-name="Breathless #2 (Remix)" data-release-meta="2024 · With Jigs Trippin" data-release-platform="SoundCloud"><img src="./assets/gary-performance.webp" width="1280" height="958" alt="" loading="lazy"><span>Breathless</span></a></div>
               <div class="release-cover release-cover--iris" data-cover style="--offset: 1"><a href="https://soundcloud.com/gary-hayward-volt-edge/iris-eyes-collaboration-gary-hayward-lyrics-and-vocalsjigs-tripping-music" target="_blank" rel="noopener noreferrer" data-release-name="Iris Eyes" data-release-meta="2025 · With Jigs Tripping" data-release-platform="SoundCloud"><img src="./assets/gary-recording.webp" width="1280" height="958" alt=""><span>Iris Eyes</span></a></div>
               <div class="release-cover" data-cover style="--offset: 2"><a href="https://volt-edge.bandcamp.com/album/emotions" target="_blank" rel="noopener noreferrer" data-release-name="Emotions" data-release-meta="2025 · With David Wurden" data-release-platform="Bandcamp"><img src="./assets/gary-performance.webp" width="1280" height="958" alt=""><span>Emotions</span></a></div>
-              <div class="release-cover release-cover--archive" data-cover style="--offset: -2"><a href="https://volt-edge.bandcamp.com/album/where-are-you" target="_blank" rel="noopener noreferrer" data-release-name="Where Are You?" data-release-meta="2022 · Volt Edge recordings from 1983" data-release-platform="Bandcamp"><img src="./assets/gary-spotlight.webp" width="1280" height="958" alt=""><span>Where<br>Are You?</span></a></div>
+              <div class="release-cover release-cover--stairway" data-cover style="--offset: -2"><a href="https://soundcloud.com/gary-hayward-volt-edge/stairway-to-the-stars-gary" target="_blank" rel="noopener noreferrer" data-release-name="Stairway to the Stars" data-release-meta="2026 · With Jigs Tripping" data-release-platform="SoundCloud"><img src="./assets/gary-blue-studio.webp" width="1440" height="1078" alt=""><span>Stairway<br>to the Stars</span></a></div>
               <div class="release-cover release-cover--tranquilise" data-cover style="--offset: -1"><a href="https://volt-edge.bandcamp.com/album/tranquilise" target="_blank" rel="noopener noreferrer" data-release-name="Tranquilise" data-release-meta="2025 · With Jigs Tripping" data-release-platform="Bandcamp"><img src="./assets/gary-recording.webp" width="1280" height="958" alt=""><span>Tranquilise</span></a></div>
             </div>
             <div class="release-vinyl" aria-hidden="true"><span></span></div>
@@ -154,22 +182,12 @@
           </div>
           <div class="release-meta shell">
             <div class="release-controls" aria-label="Release carousel controls"><button class="square-control" type="button" data-deck-prev aria-label="Previous release">−</button><button class="square-control" type="button" data-deck-next aria-label="Next release">+</button></div>
-            <div class="release-meta__title" aria-live="polite" aria-atomic="true"><h3 data-deck-name>Stairway to the Stars</h3><p data-deck-caption>2026 · With Jigs Tripping</p></div>
-            <a class="stamp stamp--paper" data-deck-link href="https://soundcloud.com/gary-hayward-volt-edge/stairway-to-the-stars-gary" target="_blank" rel="noopener noreferrer">Listen on SoundCloud</a>
+            <div class="release-meta__title" aria-live="polite" aria-atomic="true"><h3 data-deck-name>Breathless #2 (Remix)</h3><p data-deck-caption>2024 · With Jigs Trippin</p></div>
+            <a class="stamp stamp--paper" data-deck-link href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" target="_blank" rel="noopener noreferrer">Listen on SoundCloud</a>
           </div>
         </div>
       </section>
     </div>
-
-    <section class="archive section-space shell" id="archive" aria-labelledby="archive-title">
-      <h2 class="display-title" id="archive-title" data-scroll-enter><span class="scroll-type">The archive</span></h2>
-      <div class="archive__grid">
-        <article class="archive-item" data-scroll-enter data-scroll-pass><a class="archive-item__image" href="https://volt-edge.bandcamp.com/album/where-are-you" target="_blank" rel="noopener noreferrer" aria-label="Where Are You? on Bandcamp"><img src="./assets/gary-spotlight.webp" width="1280" height="958" alt=""></a><div class="archive-item__copy"><p class="eyebrow">Sydney · 1983</p><h3>Where Are You?</h3><p>Thirteen Volt Edge studio recordings from 1983, released in December 2022.</p></div></article>
-        <article class="archive-item" data-scroll-enter data-scroll-pass><a class="archive-item__image" href="https://volt-edge.bandcamp.com/track/two-timing-woman-1983" target="_blank" rel="noopener noreferrer" aria-label="Two Timing Woman on Bandcamp"><img src="./assets/gary-performance.webp" width="1280" height="958" alt=""></a><div class="archive-item__copy"><p class="eyebrow">Volt Edge · 1983</p><h3>Two Timing Woman</h3><p>One side of the band’s 1983 single, paired with “I’m Burning”.</p></div></article>
-        <article class="archive-item" data-scroll-enter data-scroll-pass><a class="archive-item__image" href="https://volt-edge.bandcamp.com/album/emotions" target="_blank" rel="noopener noreferrer" aria-label="Emotions on Bandcamp"><img src="./assets/gary-recording.webp" width="1280" height="958" alt=""></a><div class="archive-item__copy"><p class="eyebrow">Collaboration · 2025</p><h3>Emotions</h3><p>Lyrics and vocals by Gary Hayward. Music and art by David Wurden.</p></div></article>
-        <article class="archive-item" data-scroll-enter data-scroll-pass><a class="archive-item__image" href="https://volt-edge.bandcamp.com/album/tranquilise" target="_blank" rel="noopener noreferrer" aria-label="Tranquilise on Bandcamp"><img src="./assets/gary-red-studio.webp" width="1280" height="958" alt=""></a><div class="archive-item__copy"><p class="eyebrow">Collaboration · 2025</p><h3>Tranquilise</h3><p>Gary Hayward and Jigs Tripping.</p></div></article>
-      </div>
-    </section>
 
     <section class="about grain" id="about" aria-labelledby="about-title">
       <div class="about__splash"><span class="monogram monogram--about" aria-hidden="true">GH</span></div>
@@ -186,13 +204,53 @@
           <div class="gallery__head"><h3 id="gallery-title" class="eyebrow">Portraits</h3><div class="slider-controls"><button class="square-control" type="button" data-slider-prev aria-label="Previous portrait">−</button><button class="square-control" type="button" data-slider-next aria-label="Next portrait">+</button></div></div>
           <ul class="gallery__rail slider-rail" data-rail aria-label="Gary Hayward portraits" role="list">
             <li><a data-gallery href="./assets/gary-red-studio.webp"><img src="./assets/gary-red-studio.webp" width="1280" height="958" alt="Gary beside a studio microphone under red light"><span>Red studio</span></a></li>
-            <li><a data-gallery href="./assets/gary-spotlight.webp"><img src="./assets/gary-spotlight.webp" width="1280" height="958" alt="Gary between two projected musician silhouettes"><span>In the spotlight</span></a></li>
-            <li><a data-gallery href="./assets/gary-recording.webp"><img src="./assets/gary-recording.webp" width="1280" height="958" alt="Gary with headphones at a recording microphone"><span>At the microphone</span></a></li>
+            <li><a data-gallery href="./assets/gary-blue-studio.webp"><img src="./assets/gary-blue-studio.webp" width="1440" height="1078" alt="Gary in dark glasses amid blue studio lights" loading="lazy"><span>Blue studio</span></a></li>
+            <li><a data-gallery href="./assets/gary-guitar-lamps.webp"><img src="./assets/gary-guitar-lamps.webp" width="1440" height="1078" alt="Gary with an acoustic guitar beside glowing lamps" loading="lazy"><span>Acoustic portrait</span></a></li>
             <li><a data-gallery href="./assets/gary-performance.webp"><img src="./assets/gary-performance.webp" width="1280" height="958" alt="A monochrome double exposure of Gary performing on stage"><span>On stage</span></a></li>
           </ul>
         </div>
       </div>
     </section>
+
+    <div class="archive-field grain">
+      <section class="vinyl" id="vinyl" aria-labelledby="vinyl-title">
+        <h2 class="sr-only" id="vinyl-title">From the Volt Edge archive</h2>
+        <div class="vinyl__pin">
+          <div class="vinyl__mark shell"><span>Volt Edge</span><span>Sydney · 1983</span></div>
+          <a class="vinyl__record" href="#archive" aria-label="Explore the Volt Edge archive">
+            <span class="vinyl__disc" aria-hidden="true">
+              <span class="vinyl__label"><img src="./assets/volt-edge-im-burning.webp" width="1200" height="1600" alt="" loading="lazy"></span>
+            </span>
+          </a>
+          <div class="vinyl__sleeve" aria-hidden="true">
+            <img src="./assets/volt-edge-im-burning.webp" width="1200" height="1600" alt="" loading="lazy">
+            <span>I’m Burning</span>
+          </div>
+          <p class="vinyl__cue"><a href="#archive">Explore the Volt Edge archive</a></p>
+        </div>
+      </section>
+      <section class="archive section-space shell" id="archive" aria-labelledby="archive-title">
+        <h2 class="display-title" id="archive-title" data-scroll-enter><span class="scroll-type">Volt Edge archive</span></h2>
+        <div class="archive__grid">
+          <article class="archive-item" data-scroll-enter data-scroll-pass>
+            <a class="archive-item__image archive-item__image--vintage" href="https://volt-edge.bandcamp.com/album/where-are-you" target="_blank" rel="noopener noreferrer" aria-label="Where Are You? on Bandcamp"><img src="./assets/volt-edge-stage-archive.webp" width="810" height="1080" alt="Vintage performance photo from the Volt Edge archive" loading="lazy"></a>
+            <div class="archive-item__copy">
+              <p class="eyebrow">Sydney · 1983</p><h3>Where Are You?</h3>
+              <p>Thirteen Volt Edge studio recordings from 1983, released in December 2022.</p>
+              <a href="https://volt-edge.bandcamp.com/album/where-are-you" target="_blank" rel="noopener noreferrer">Listen to the album</a>
+            </div>
+          </article>
+          <article class="archive-item" data-scroll-enter data-scroll-pass>
+            <a class="archive-item__image archive-item__image--single" href="https://volt-edge.bandcamp.com/track/im-burning-1983" target="_blank" rel="noopener noreferrer" aria-label="I’m Burning on Bandcamp"><img src="./assets/volt-edge-im-burning.webp" width="1200" height="1600" alt="Original Volt Edge I’m Burning Side 2 record label" loading="lazy"></a>
+            <div class="archive-item__copy">
+              <p class="eyebrow">Volt Edge · 1983</p><h3>Two Timing Woman / I’m Burning</h3>
+              <p>The band’s 1983 single, recorded at Ramrod Studios.</p>
+              <p><a href="https://volt-edge.bandcamp.com/track/two-timing-woman-1983" target="_blank" rel="noopener noreferrer">Two Timing Woman</a> · <a href="https://volt-edge.bandcamp.com/track/im-burning-1983" target="_blank" rel="noopener noreferrer">I’m Burning</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
   </main>
 
   <footer class="footer grain" id="footer">
@@ -200,7 +258,7 @@
     <div class="footer__content shell" data-scroll-enter>
       <a class="stamp stamp--paper" href="https://www.facebook.com/gary.hayward.754" target="_blank" rel="noopener noreferrer">Contact Gary</a>
       <div class="footer__grid" data-scroll-enter data-scroll-pass>
-        <nav aria-label="Listen to Gary Hayward"><a href="https://soundcloud.com/gary-hayward-volt-edge" target="_blank" rel="noopener noreferrer">SoundCloud</a><a href="https://volt-edge.bandcamp.com/music" target="_blank" rel="noopener noreferrer">Bandcamp</a><a href="#releases">Releases</a></nav>
+        <nav aria-label="Listen to Gary Hayward"><a href="https://soundcloud.com/gary-hayward-volt-edge" target="_blank" rel="noopener noreferrer">SoundCloud</a><a href="https://volt-edge.bandcamp.com/music" target="_blank" rel="noopener noreferrer">Bandcamp</a><a href="#music-videos">Videos</a><a href="#releases">Releases</a></nav>
         <div class="footer__emblem" aria-hidden="true">GH</div>
         <nav aria-label="More about Gary Hayward"><a href="https://www.facebook.com/gary.hayward.754" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.buddhashop.com.au/" target="_blank" rel="noopener noreferrer">Buddha Shop</a><a href="./assets/gary-hayward-press-kit.zip" download>Press kit</a></nav>
       </div>
@@ -216,8 +274,8 @@
   </aside>
   <dialog class="site-menu" id="site-menu" aria-labelledby="menu-title">
     <div class="site-menu__inner grain">
-      <div class="site-menu__head"><h2 id="menu-title" class="eyebrow">Explore Volt Edge</h2><button class="square-control" type="button" data-menu-close aria-label="Close menu">×</button></div>
-      <nav aria-label="Site sections"><a href="#tracks">Music</a><a href="#shop">Shop &amp; extras</a><a href="#live">Live dates</a><a href="#releases">Releases</a><a href="#about">About</a></nav>
+      <div class="site-menu__head"><h2 id="menu-title" class="eyebrow">Explore Gary Hayward</h2><button class="square-control" type="button" data-menu-close aria-label="Close menu">×</button></div>
+      <nav aria-label="Site sections"><a href="#music-videos">Music videos</a><a href="#tracks">Track list</a><a href="#releases">Releases</a><a href="#about">About</a><a href="#shop">Shop &amp; extras</a><a href="#live">Live dates</a><a href="#archive">Volt Edge archive</a></nav>
       <a class="site-menu__social" href="https://www.facebook.com/gary.hayward.754" target="_blank" rel="noopener noreferrer">Find Gary on Facebook</a>
     </div>
   </dialog>
@@ -227,6 +285,11 @@
       <img data-photo-image src="./assets/gary-red-studio.webp" width="1280" height="958" alt="">
       <div class="photo-viewer__foot"><button class="square-control" type="button" data-photo-prev aria-label="Previous portrait">−</button><p id="photo-title" aria-live="polite">Portrait</p><button class="square-control" type="button" data-photo-next aria-label="Next portrait">+</button></div>
     </div>
+  </dialog>
+  <dialog class="music-viewer" aria-labelledby="music-viewer-title">
+    <div class="music-viewer__bar"><h2 id="music-viewer-title">Music video</h2><button class="square-control" type="button" data-video-close aria-label="Close music video">×</button></div>
+    <div class="music-viewer__frame" data-video-frame></div>
+    <a class="music-viewer__external" data-video-external target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
   </dialog>
 </body>
 </html>
