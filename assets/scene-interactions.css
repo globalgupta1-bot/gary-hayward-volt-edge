@@ -122,14 +122,6 @@
     clip-path: inset(0 0 calc((1 - var(--scroll-enter, 1)) * 74%));
     object-position: calc(53% + var(--scroll-pass, .5) * 12%);
   }
-  html[data-scroll-origin] .feature__poster img {
-    animation: none;
-    transform: translateY(calc((.5 - var(--scroll-pass, .5)) * 15%)) scale(calc(1.21 - var(--scroll-enter, 1) * .045));
-  }
-  html[data-scroll-origin] .feature__action {
-    translate: 0 calc((1 - var(--scroll-enter, 1)) * 2.2rem);
-    opacity: calc(.5 + var(--scroll-enter, 1) * .5);
-  }
   html[data-scroll-origin] .extras .extra-card__visual {
     translate: 0 calc((1 - var(--scroll-enter, 1)) * var(--card-rise, 3.1rem));
     scale: calc(.91 + var(--scroll-enter, 1) * .09);
@@ -219,7 +211,7 @@
     opacity: calc(.48 + var(--scroll-enter, 1) * .52);
   }
 
-  html[data-scroll-origin] :is(.platforms, .archive-item, .live, .feature__action, .gallery, .footer__content, .footer__grid):focus-within {
+  html[data-scroll-origin] :is(.platforms, .archive-item, .live, .gallery, .footer__content, .footer__grid):focus-within {
     --scroll-enter: 1 !important;
   }
 
