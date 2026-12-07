@@ -330,10 +330,10 @@
   function setupPhotoViewer() {
     const viewer = document.querySelector(".photo-viewer");
     if (typeof viewer.showModal !== "function") return;
-    const links = [...document.querySelectorAll("[data-gallery]")];
     const image = viewer.querySelector("[data-photo-image]");
     const caption = viewer.querySelector("#photo-title");
     const close = viewer.querySelector("[data-photo-close]");
+    let links = [];
     let current = 0;
     let opener;
     let swipe;
@@ -344,17 +344,21 @@
       image.alt = links[current].querySelector("img").alt;
       caption.textContent = links[current].querySelector("span").textContent;
     }
-    links.forEach((link, index) => {
-      link.setAttribute("aria-haspopup", "dialog");
-      link.addEventListener("click", (event) => {
-        if (!plainClick(event)) return;
-        event.preventDefault();
-        opener = link;
-        show(index);
-        viewer.showModal();
-        close.focus();
+    for (const gallery of document.querySelectorAll("[data-gallery-group]")) {
+      const groupLinks = [...gallery.querySelectorAll("[data-gallery]")];
+      groupLinks.forEach((link, index) => {
+        link.setAttribute("aria-haspopup", "dialog");
+        link.addEventListener("click", (event) => {
+          if (!plainClick(event)) return;
+          event.preventDefault();
+          links = groupLinks;
+          opener = link;
+          show(index);
+          viewer.showModal();
+          close.focus();
+        });
       });
-    });
+    }
     viewer.querySelector("[data-photo-prev]").addEventListener("click", () => show(current - 1));
     viewer.querySelector("[data-photo-next]").addEventListener("click", () => show(current + 1));
     close.addEventListener("click", () => viewer.close());
