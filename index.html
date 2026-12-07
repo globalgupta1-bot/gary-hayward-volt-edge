@@ -17,12 +17,14 @@
   <link rel="stylesheet" href="./assets/scene-interactions.css">
   <link rel="stylesheet" href="./assets/gallery-gestures.css">
   <link rel="stylesheet" href="./assets/bio-scroll.css">
-  <link rel="stylesheet" href="./assets/artist-edition.css">
+  <link rel="stylesheet" href="./assets/artist-edition.css?v=20261208-2">
+  <link rel="stylesheet" href="./assets/highlights.css">
   <script defer src="./assets/site.js"></script>
   <script defer src="./assets/scroll-scenes.js"></script>
   <script defer src="./assets/scene-interactions.js"></script>
   <script defer src="./assets/scroll-glide.js"></script>
-  <script defer src="./assets/music-videos.js"></script>
+  <script defer src="./assets/music-videos.js?v=20261208"></script>
+  <script defer src="./assets/highlights.js"></script>
   <title>Gary Hayward | Music &amp; Videos</title>
 </head>
 <body>
@@ -59,40 +61,73 @@
           <h2 class="spotlight-title display-title" id="featured-title"><span class="scroll-type">Breathless</span></h2>
           <p>Vocals by Gary Hayward. Music by Jigs Trippin.</p>
           <div class="spotlight-actions">
-            <a class="stamp stamp--paper" href="https://www.youtube.com/watch?v=dPLY2OHepz8" data-video-title="Breathless" target="_blank" rel="noopener noreferrer">Watch Breathless</a>
+            <a class="stamp stamp--paper" href="https://www.youtube.com/watch?v=FNCCYJv8r1E" data-video-title="Breathless × AICANFEEL" target="_blank" rel="noopener noreferrer">Watch Breathless</a>
             <a class="stamp stamp--outline" href="https://soundcloud.com/gary-hayward-volt-edge/breathless-2" target="_blank" rel="noopener noreferrer">Listen to the remix</a>
           </div>
         </div>
-        <div class="spotlight-art">
-          <img src="./assets/gary-performance.webp" width="1280" height="958" alt="Black-and-white double exposure of Gary singing on stage" decoding="async">
-        </div>
+        <a class="spotlight-art" href="https://www.youtube.com/watch?v=FNCCYJv8r1E" data-video-title="Breathless × AICANFEEL" target="_blank" rel="noopener noreferrer" aria-label="Watch Breathless × AICANFEEL">
+          <img src="./assets/video-fnccyjv8r1e.webp" width="1280" height="720" alt="" decoding="async">
+          <span class="spotlight-art__play" aria-hidden="true"></span>
+        </a>
       </div>
     </section>
 
-    <section class="screening-section grain" id="music-videos" aria-labelledby="videos-title">
+    <section class="screening-section grain" id="music-videos" data-scroll-pass aria-labelledby="videos-title">
       <div class="shell">
-        <header class="screening-head"><h2 class="display-title" id="videos-title" data-scroll-enter><span class="scroll-type">Music videos</span></h2></header>
+        <header class="screening-head" data-scroll-enter>
+          <h2 class="display-title" id="videos-title"><span class="scroll-type">Music videos</span></h2>
+          <a class="screening-channel" href="https://www.youtube.com/@GARYHAYWARD_412" target="_blank" rel="noopener noreferrer">Gary’s YouTube channel</a>
+        </header>
         <div class="video-grid">
-          <article class="video-card" data-scroll-enter data-scroll-pass>
-            <a class="video-card__art video-card__art--breathless" href="https://www.youtube.com/watch?v=dPLY2OHepz8" data-video-title="Breathless" target="_blank" rel="noopener noreferrer" aria-label="Watch Breathless">
-              <span class="video-card__poster-title" aria-hidden="true">Breathless</span>
-              <span class="video-card__play" aria-hidden="true"></span>
+          <article class="video-card" data-video-tone="blue" data-scroll-enter data-scroll-pass>
+            <a class="video-card__link" href="https://www.youtube.com/watch?v=togrCi8vGRI" data-video-title="Gary Hayward" target="_blank" rel="noopener noreferrer" aria-label="Watch Gary Hayward">
+              <span class="video-card__art">
+                <img src="./assets/video-togrci8vgri.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="video-card__play" aria-hidden="true"></span>
+              </span>
+              <div class="video-card__copy">
+                <h3 class="video-card__title">Gary Hayward</h3>
+                <span class="video-card__duration">4:34</span>
+              </div>
             </a>
-            <div class="video-card__copy"><h3 class="video-card__title">Breathless</h3><p>With Jigs Trippin</p></div>
           </article>
-          <article class="video-card" data-scroll-enter data-scroll-pass>
-            <a class="video-card__art video-card__art--free" href="https://www.youtube.com/watch?v=e7LiFRUADeQ" data-video-title="FREE" target="_blank" rel="noopener noreferrer" aria-label="Watch FREE">
-              <span class="video-card__poster-title" aria-hidden="true">Free</span>
-              <span class="video-card__play" aria-hidden="true"></span>
+          <article class="video-card" data-video-tone="copper" data-scroll-enter data-scroll-pass>
+            <a class="video-card__link" href="https://www.youtube.com/watch?v=FNCCYJv8r1E" data-video-title="Breathless × AICANFEEL" target="_blank" rel="noopener noreferrer" aria-label="Watch Breathless × AICANFEEL">
+              <span class="video-card__art">
+                <img src="./assets/video-fnccyjv8r1e.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="video-card__play" aria-hidden="true"></span>
+              </span>
+              <div class="video-card__copy">
+                <h3 class="video-card__title">Breathless × AICANFEEL</h3>
+                <p>With Jigs Trippin</p>
+                <span class="video-card__duration">5:14</span>
+              </div>
             </a>
-            <div class="video-card__copy"><h3 class="video-card__title">FREE</h3><p>With Jigs Trippin</p></div>
           </article>
-          <article class="video-card" data-scroll-enter data-scroll-pass>
-            <a class="video-card__art" href="https://www.youtube.com/watch?v=JvG5gP-Fouc" data-video-title="Nowhere Man Two" target="_blank" rel="noopener noreferrer" aria-label="Watch Nowhere Man Two">
-              <img src="./assets/gary-blue-studio.webp" width="1440" height="1078" alt="" loading="lazy" decoding="async">
-              <span class="video-card__play" aria-hidden="true"></span>
+          <article class="video-card" data-video-tone="gold" data-scroll-enter data-scroll-pass>
+            <a class="video-card__link" href="https://www.youtube.com/watch?v=s1XTgg00ABo" data-video-title="Gary" target="_blank" rel="noopener noreferrer" aria-label="Watch Gary">
+              <span class="video-card__art">
+                <img src="./assets/video-s1xtgg00abo.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="video-card__play" aria-hidden="true"></span>
+              </span>
+              <div class="video-card__copy">
+                <h3 class="video-card__title">Gary</h3>
+                <span class="video-card__duration">3:54</span>
+              </div>
             </a>
-            <div class="video-card__copy"><h3 class="video-card__title">Nowhere Man Two</h3><p>With David Wurden</p></div>
+          </article>
+          <article class="video-card" data-video-tone="violet" data-scroll-enter data-scroll-pass>
+            <a class="video-card__link" href="https://www.youtube.com/watch?v=JvG5gP-Fouc" data-video-title="Nowhere Man Two" target="_blank" rel="noopener noreferrer" aria-label="Watch Nowhere Man Two">
+              <span class="video-card__art">
+                <img src="./assets/video-jvg5gp-fouc.webp" width="1280" height="720" alt="" loading="lazy" decoding="async">
+                <span class="video-card__play" aria-hidden="true"></span>
+              </span>
+              <div class="video-card__copy">
+                <h3 class="video-card__title">Nowhere Man Two</h3>
+                <p>With David Wurden</p>
+                <span class="video-card__duration">5:14</span>
+              </div>
+            </a>
           </article>
         </div>
       </div>
@@ -100,26 +135,54 @@
 
     <section class="artwork-section grain" id="highlights" data-scroll-pass aria-labelledby="highlights-title">
       <div class="shell">
-        <h2 class="display-title" id="highlights-title" data-scroll-enter><span class="scroll-type">Highlights</span></h2>
-        <div class="artwork-grid" data-gallery-group>
-          <figure class="artwork-frame artwork-frame--wide" data-scroll-enter data-scroll-pass>
-            <a href="./assets/gary-winged-horizon.webp" data-gallery>
-              <img src="./assets/gary-winged-horizon.webp" width="1760" height="857" alt="Gary kneels beside a white winged horse above a coastal city under a golden sky" loading="lazy" decoding="async">
-              <span class="artwork-frame__caption">Under a golden sky</span>
-            </a>
-          </figure>
-          <figure class="artwork-frame" data-scroll-enter data-scroll-pass>
-            <a href="./assets/gary-silver-portrait.webp" data-gallery>
-              <img src="./assets/gary-silver-portrait.webp" width="1440" height="810" alt="A woman in a silver dress stands beside a bronze robot holding a camera" loading="lazy" decoding="async">
-              <span class="artwork-frame__caption">Silver portrait</span>
-            </a>
-          </figure>
-          <figure class="artwork-frame" data-scroll-enter data-scroll-pass>
-            <a href="./assets/gary-winged-ruins.webp" data-gallery>
-              <img src="./assets/gary-winged-ruins.webp" width="1440" height="709" alt="Gary walks through stone ruins beside a white horse with outstretched wings" loading="lazy" decoding="async">
-              <span class="artwork-frame__caption">Through the ruins</span>
-            </a>
-          </figure>
+        <header class="artwork-heading" data-scroll-enter>
+          <h2 class="display-title" id="highlights-title"><span class="scroll-type">Highlights</span></h2>
+        </header>
+        <div class="artwork-gallery" data-artwork-gallery data-artwork-tone="gold" data-scroll-enter data-scroll-pass>
+          <div class="artwork-stage" id="highlight-stage" data-gallery-group>
+            <figure class="artwork-frame" data-highlight-frame data-highlight-tone="gold">
+              <a href="./assets/gary-winged-horizon.webp" data-gallery aria-label="Under a golden sky, open full size">
+                <img src="./assets/gary-winged-horizon.webp" width="1760" height="857" alt="Gary kneels beside a white winged horse above a coastal city under a golden sky" loading="lazy" decoding="async">
+                <span class="artwork-frame__caption">Under a golden sky</span>
+                <span class="artwork-frame__expand" aria-hidden="true">Full size <i></i></span>
+              </a>
+            </figure>
+            <figure class="artwork-frame" data-highlight-frame data-highlight-tone="silver">
+              <a href="./assets/gary-silver-portrait.webp" data-gallery aria-label="Silver portrait, open full size">
+                <img src="./assets/gary-silver-portrait.webp" width="1440" height="810" alt="A woman in a silver dress stands beside a bronze robot holding a camera" loading="lazy" decoding="async">
+                <span class="artwork-frame__caption">Silver portrait</span>
+                <span class="artwork-frame__expand" aria-hidden="true">Full size <i></i></span>
+              </a>
+            </figure>
+            <figure class="artwork-frame" data-highlight-frame data-highlight-tone="copper">
+              <a href="./assets/gary-winged-ruins.webp" data-gallery aria-label="Through the ruins, open full size">
+                <img src="./assets/gary-winged-ruins.webp" width="1440" height="709" alt="Gary walks through stone ruins beside a white horse with outstretched wings" loading="lazy" decoding="async">
+                <span class="artwork-frame__caption">Through the ruins</span>
+                <span class="artwork-frame__expand" aria-hidden="true">Full size <i></i></span>
+              </a>
+            </figure>
+          </div>
+          <div class="artwork-controls" data-highlight-controls hidden>
+            <div class="artwork-thumbs" role="group" aria-label="Choose an image">
+              <button class="artwork-thumb" type="button" data-highlight-select aria-controls="highlight-stage" aria-label="Show Under a golden sky">
+                <img src="./assets/gary-winged-horizon.webp" width="1760" height="857" alt="" loading="lazy" decoding="async">
+                <span>Under a golden sky</span>
+              </button>
+              <button class="artwork-thumb" type="button" data-highlight-select aria-controls="highlight-stage" aria-label="Show Silver portrait">
+                <img src="./assets/gary-silver-portrait.webp" width="1440" height="810" alt="" loading="lazy" decoding="async">
+                <span>Silver portrait</span>
+              </button>
+              <button class="artwork-thumb" type="button" data-highlight-select aria-controls="highlight-stage" aria-label="Show Through the ruins">
+                <img src="./assets/gary-winged-ruins.webp" width="1440" height="709" alt="" loading="lazy" decoding="async">
+                <span>Through the ruins</span>
+              </button>
+            </div>
+            <div class="artwork-steps" aria-label="Gallery navigation">
+              <button class="square-control" type="button" data-highlight-prev aria-controls="highlight-stage" aria-label="Previous highlight">‹</button>
+              <span class="artwork-counter" data-highlight-status aria-live="polite" aria-atomic="true">1 of 3</span>
+              <button class="square-control" type="button" data-highlight-next aria-controls="highlight-stage" aria-label="Next highlight">›</button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -314,7 +377,13 @@
   <dialog class="music-viewer" aria-labelledby="music-viewer-title">
     <div class="music-viewer__bar"><h2 id="music-viewer-title">Music video</h2><button class="square-control" type="button" data-video-close aria-label="Close music video">×</button></div>
     <div class="music-viewer__frame" data-video-frame></div>
-    <a class="music-viewer__external" data-video-external target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+    <div class="music-viewer__footer">
+      <a class="music-viewer__external" data-video-external target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+      <div class="music-viewer__nav" role="group" aria-label="Music video navigation">
+        <button class="square-control" type="button" data-video-prev aria-label="Previous video">‹</button>
+        <button class="square-control" type="button" data-video-next aria-label="Next video">›</button>
+      </div>
+    </div>
   </dialog>
 </body>
 </html>
