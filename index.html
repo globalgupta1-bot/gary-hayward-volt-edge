@@ -19,14 +19,14 @@
   <link rel="stylesheet" href="./assets/bio-scroll.css">
   <link rel="stylesheet" href="./assets/artist-edition.css?v=20261208-2">
   <link rel="stylesheet" href="./assets/highlights.css">
-  <link rel="stylesheet" href="./assets/reviews.css">
+  <link rel="stylesheet" href="./assets/reviews.css?v=2">
   <script defer src="./assets/site.js"></script>
   <script defer src="./assets/scroll-scenes.js"></script>
   <script defer src="./assets/scene-interactions.js"></script>
   <script defer src="./assets/scroll-glide.js"></script>
   <script defer src="./assets/music-videos.js?v=20261208"></script>
   <script defer src="./assets/highlights.js"></script>
-  <script defer src="./assets/reviews.js"></script>
+  <script defer src="./assets/reviews.js?v=2"></script>
   <title>Gary Hayward | Music &amp; Videos</title>
 </head>
 <body>
@@ -283,13 +283,10 @@
     <section class="reviews grain" id="reviews" aria-labelledby="reviews-title" data-review-slider>
       <div class="reviews__head shell">
         <h2 class="reviews__title" id="reviews-title">Reviews</h2>
-        <div class="reviews__controls" data-review-controls role="group" aria-label="Review controls" hidden>
-          <button type="button" data-review-prev aria-label="Previous review" aria-controls="review-strip"><span aria-hidden="true">←</span></button>
-          <button type="button" data-review-toggle aria-controls="review-strip">Pause</button>
-          <button type="button" data-review-next aria-label="Next review" aria-controls="review-strip"><span aria-hidden="true">→</span></button>
-        </div>
       </div>
-      <div class="reviews__window shell" id="review-strip" tabindex="0" role="region" aria-label="Reviews from listeners" data-review-window>
+      <p class="sr-only" id="review-strip-help">Use the arrow keys or swipe to browse. Press Space or tap a review to pause or resume automatic scrolling.</p>
+      <p class="sr-only" data-review-status role="status"></p>
+      <div class="reviews__window shell" id="review-strip" tabindex="0" role="region" aria-label="Reviews from listeners" aria-describedby="review-strip-help" data-review-window>
         <div class="reviews__row">
           <ul class="reviews__list" role="list">
             <li class="review-card">

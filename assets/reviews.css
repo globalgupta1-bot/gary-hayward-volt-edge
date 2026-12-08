@@ -12,11 +12,6 @@
 }
 
 .reviews__head {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: end;
-  gap: 1.2rem;
   margin-block-end: clamp(1.2rem, 3vw, 2.5rem);
 }
 
@@ -27,38 +22,6 @@
   text-transform: uppercase;
 }
 
-.reviews__controls {
-  display: flex;
-  gap: .5rem;
-}
-
-.reviews__controls[hidden],
-.reviews__controls button[hidden],
-.reviews__list[hidden] {
-  display: none;
-}
-
-.reviews__controls button {
-  display: grid;
-  min-inline-size: 2.75rem;
-  min-block-size: 2.75rem;
-  padding-inline: .75rem;
-  place-items: center;
-  border: 1px solid #dac6e38c;
-  border-radius: .25rem;
-  background: #211a34;
-  color: inherit;
-  font: inherit;
-  font-size: .85rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.reviews__controls button[data-review-toggle] { min-inline-size: 4.5rem; }
-.reviews__controls button:hover { background: #503b61; }
-.reviews__controls button span { font-size: 1.1rem; }
-
-.reviews__controls button:focus-visible,
 .reviews__window:focus-visible {
   outline: 2px solid #ffdbad;
   outline-offset: 4px;
@@ -66,11 +29,11 @@
 
 .reviews__window {
   overflow-x: auto;
-  padding-block-end: .65rem;
-  scrollbar-color: #ad91bc #231c35;
-  scrollbar-width: thin;
+  scrollbar-width: none;
   overscroll-behavior-inline: contain;
 }
+
+.reviews__window::-webkit-scrollbar { display: none; }
 
 .reviews__row {
   position: relative;
@@ -86,6 +49,8 @@
   padding: 0 var(--review-gap) 0 0;
   list-style: none;
 }
+
+.reviews__list[hidden] { display: none; }
 
 .review-card {
   --review-accent: #ffd2ab;
