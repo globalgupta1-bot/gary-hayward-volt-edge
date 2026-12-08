@@ -2,11 +2,10 @@
   "use strict";
 
   const section = document.querySelector("[data-review-slider]");
-  if (!section) return;
+  if (!section || !("IntersectionObserver" in window)) return;
 
   const viewport = section.querySelector("[data-review-window]");
-  const controls = section.querySelector("[data-review-controls]");
-  const toggle = section.querySelector("[data-review-toggle]");
+  const status = section.querySelector("[data-review-status]");
   const list = viewport.querySelector(".reviews__list");
   const cards = Array.from(list.children);
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
@@ -19,6 +18,7 @@
   let frame = 0;
   let lastTime = null;
   let position = 0;
+  let idleTimer = 0;
   let paused = false;
   let hovered = false;
   let inView = false;
@@ -34,8 +34,7 @@
   }
 
   function sync() {
-    const running = inView && !paused && !hovered && !motion.matches
-      && !document.hidden && document.activeElement !== viewport;
+    const running = inView && !paused && !hovered && !idleTimer && !motion.matches && !document.hidden;
 
     if (running && !frame) {
       position = viewport.scrollLeft % list.offsetWidth;
@@ -45,18 +44,27 @@
       cancelAnimationFrame(frame);
       frame = 0;
     }
-
-    toggle.textContent = paused ? "Play" : "Pause";
-    toggle.setAttribute("aria-label", paused ? "Play review scrolling" : "Pause review scrolling");
   }
 
-  function stopForInput() {
-    paused = true;
+  function pauseForInput() {
+    if (motion.matches) return;
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(() => {
+      idleTimer = 0;
+      sync();
+    }, 2000);
+    sync();
+  }
+
+  function togglePause() {
+    if (motion.matches) return;
+    paused = !paused;
+    status.textContent = paused ? "Review scrolling paused." : "Review scrolling will resume.";
     sync();
   }
 
   function step(direction) {
-    stopForInput();
+    pauseForInput();
     const offset = viewport.scrollLeft % list.offsetWidth;
     const maxOffset = viewport.scrollWidth - viewport.clientWidth;
     const starts = cards.map((card) => Math.min(card.offsetLeft, maxOffset));
@@ -69,33 +77,30 @@
 
   function updateMotion() {
     copy.hidden = motion.matches;
-    toggle.hidden = motion.matches;
     sync();
   }
 
-  section.querySelector("[data-review-prev]").addEventListener("click", () => step(-1));
-  section.querySelector("[data-review-next]").addEventListener("click", () => step(1));
-  toggle.addEventListener("click", () => {
-    paused = !paused;
-    sync();
-  });
-  viewport.addEventListener("pointerenter", (event) => {
-    hovered = event.pointerType === "mouse" || event.pointerType === "pen";
+  viewport.addEventListener("pointermove", (event) => {
+    if (hovered || event.pointerType === "touch" || (!event.movementX && !event.movementY)) return;
+    hovered = true;
     sync();
   });
   viewport.addEventListener("pointerleave", () => {
     hovered = false;
     sync();
   });
-  viewport.addEventListener("pointerdown", stopForInput);
+  viewport.addEventListener("pointerdown", pauseForInput);
+  viewport.addEventListener("touchmove", pauseForInput, { passive: true });
+  viewport.addEventListener("click", togglePause);
   viewport.addEventListener("wheel", (event) => {
-    if (event.deltaX || event.shiftKey) stopForInput();
+    if (event.deltaX || event.shiftKey) pauseForInput();
   }, { passive: true });
-  viewport.addEventListener("focus", sync);
-  viewport.addEventListener("blur", sync);
   viewport.addEventListener("keydown", (event) => {
     if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    if (event.key === " " && !motion.matches) {
+      event.preventDefault();
+      if (!event.repeat) togglePause();
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
       event.preventDefault();
       step(event.key === "ArrowLeft" ? -1 : 1);
     }
@@ -106,6 +111,5 @@
     inView = entry.isIntersecting;
     sync();
   }).observe(viewport);
-  controls.hidden = false;
   updateMotion();
 })();
